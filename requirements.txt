@@ -1,0 +1,5 @@
+mediapipe
+gradio
+pandas
+numpy
+opencv-python-headless
